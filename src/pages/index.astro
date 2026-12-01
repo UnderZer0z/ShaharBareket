@@ -4,7 +4,11 @@ import ProjectCard from "../components/ProjectCard.astro";
 import ContactForm from "../components/ContactForm.astro";
 import { getCollection } from "astro:content";
 
-const projects = await getCollection("projects");
+const allProjects = await getCollection("projects");
+// sort the project i only want to show.
+const projects = allProjects.filter( p => p.data.showOnIndex === true);
+
+
 const blogPosts = await getCollection("blog");
 
 // Sort blog posts by date if present

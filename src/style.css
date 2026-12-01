@@ -1,7 +1,7 @@
-/* @import "tailwindcss";
+@import "tailwindcss";
 @theme {
   --breakpoint-m: 900px;
-} */
+}
 
 body{
   padding: 32px;
