@@ -1,7 +1,7 @@
 ---
-title: "Blog Post Title #1"
-excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce viverra sem eros, et elementum orci dictum vitae."
-img: "https://placehold.co/320x200/png"
-date: "2026-07-02"
+title: "2017 New Year, New Website, New Me? "
+excerpt: "whats going on with me on 2027? "
+img: https://placehold.co/320x200/png
+date: 2026-12-04
 ---
-Welcome to my first blog post managed via Decap CMS!
+Welcome to my first blog post managed via Decap CMS! !
