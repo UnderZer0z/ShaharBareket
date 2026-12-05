@@ -12,7 +12,7 @@ const { id, title, text, img } = Astro.props;
 <a href={"projects/" + id}>
   <article
     id={id}
-    class="bg-[#2C2C2C] rounded-lg flex flex-col p-[10px] w-[320px] h-[300px] gap-[4px]"
+    class="bg-[#2C2C2C] rounded-lg flex flex-col p-[10px] w-[320px] h-[300px] gap-1"
   >
     <img
       src={img}
@@ -20,7 +20,7 @@ const { id, title, text, img } = Astro.props;
       loading="lazy"
       width="200"
       height="182"
-      class="object-cover w-full h-[200px] rounded-[4px]"
+      class="object-cover w-full h-[200px] rounded-[4px] shadow-lg"
     />
     <h3 class="text-[24px] font-bold h-[31px]">{title}</h3>
     <p class="text-[16px] font-light line-clamp-2 leading-5 h-[42px] opacity-85">

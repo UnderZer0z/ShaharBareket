@@ -1,6 +1,6 @@
 ---
-title: "[W.I.P] - LomCode"
-text: "Teaching programming for Israelis"
-img: "/img/lomcode-banner.webp"
-showOnIndex: True 
+title: "LomCode.com"
+text: "A Platform helping Israelis to learn programming at their own pace in Hebrew.."
+img: "/img/lomcode-banner.png"
+showOnIndex: True
 ---
